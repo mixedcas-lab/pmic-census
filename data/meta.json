@@ -1,29 +1,29 @@
 {
  "title": "PMIC Census",
  "source": "IEEE Xplore API (records collected by adc-census)",
- "updated": "2026-11-15",
+ "updated": "2026-12-15",
  "coverage_from": "1997-01",
- "coverage_to": "2026-10",
- "total": 2402,
- "core": 2067,
+ "coverage_to": "2026-12",
+ "total": 2429,
+ "core": 2091,
  "by_venue": {
-  "TCAS-I": 414,
-  "TCAS-II": 336,
-  "JSSC": 394,
+  "TCAS-I": 417,
+  "TCAS-II": 339,
+  "JSSC": 399,
+  "ESSCIRC": 117,
   "TVLSI": 88,
   "VLSI": 135,
   "CICC": 180,
   "ISSCC": 272,
-  "A-SSCC": 104,
-  "ESSCIRC": 106,
-  "SSC-L": 38
+  "SSC-L": 40,
+  "A-SSCC": 104
  },
  "by_type": {
-  "System": 396,
-  "Switched-capacitor": 279,
-  "Inductive": 877,
-  "Hybrid": 316,
-  "Unspecified": 199
+  "Switched-capacitor": 280,
+  "System": 400,
+  "Inductive": 885,
+  "Hybrid": 326,
+  "Unspecified": 200
  },
- "last_run_new": 8
+ "last_run_new": 27
 }
